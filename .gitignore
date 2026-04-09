@@ -1,0 +1,10 @@
+// add modules
+node_modules/
+//add json
+*.json
+//add log
+*.log
+//add env
+.env
+//add dist
+
